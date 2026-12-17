@@ -2678,6 +2678,10 @@
 		(color 0 0 0 0)
 		(uuid "ffd0babd-7a85-43a2-bdd3-41c8698b6b9a")
 	)
+	(no_connect
+		(at 44.45 176.53)
+		(uuid "4fa3b190-a6d5-4e22-8127-f2bff2c56089")
+	)
 	(wire
 		(pts
 			(xy 181.61 224.79) (xy 158.75 224.79)
@@ -7426,7 +7430,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 173.99 148.59 180)
+		(at 173.99 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7436,7 +7440,7 @@
 		(dnp no)
 		(uuid "02cb7dff-a227-47a3-b873-ad6d3281689f")
 		(property "Reference" "LED67"
-			(at 173.99 137.16 0)
+			(at 173.99 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7446,7 +7450,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 173.99 134.62 0)
+			(at 173.99 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7456,7 +7460,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 172.72 140.97 0)
+			(at 175.26 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7468,7 +7472,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 171.45 139.065 0)
+			(at 176.53 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7523,7 +7527,7 @@
 		(dnp no)
 		(uuid "041c05b7-1f51-44ac-bd6f-8ec26c56f28f")
 		(property "Reference" "LED77"
-			(at 92.71 165.1 0)
+			(at 92.71 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7533,7 +7537,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 92.71 162.56 0)
+			(at 92.71 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9193,7 +9197,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 72.39 148.59 180)
+		(at 72.39 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9203,7 +9207,7 @@
 		(dnp no)
 		(uuid "267e14eb-3804-4d97-b12b-f3482ac777e6")
 		(property "Reference" "LED62"
-			(at 72.39 137.16 0)
+			(at 72.39 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9213,7 +9217,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 72.39 134.62 0)
+			(at 72.39 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9223,7 +9227,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 71.12 140.97 0)
+			(at 73.66 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9235,7 +9239,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 69.85 139.065 0)
+			(at 74.93 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9618,7 +9622,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 92.71 148.59 180)
+		(at 92.71 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9628,7 +9632,7 @@
 		(dnp no)
 		(uuid "2b0526a0-47ec-41a1-b214-734930a94b14")
 		(property "Reference" "LED63"
-			(at 92.71 137.16 0)
+			(at 92.71 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9638,7 +9642,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 92.71 134.62 0)
+			(at 92.71 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9648,7 +9652,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 91.44 140.97 0)
+			(at 93.98 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9660,7 +9664,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 90.17 139.065 0)
+			(at 95.25 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10130,7 +10134,7 @@
 		(dnp no)
 		(uuid "34f52c81-9434-4937-b4b5-0a29620da0e0")
 		(property "Reference" "LED79"
-			(at 214.63 165.1 0)
+			(at 214.63 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10140,7 +10144,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 214.63 162.56 0)
+			(at 214.63 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10469,7 +10473,7 @@
 		(dnp no)
 		(uuid "3af2b4e3-57cb-4c7f-99d8-ea4533ebdec8")
 		(property "Reference" "LED80"
-			(at 234.95 165.1 0)
+			(at 234.95 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10479,7 +10483,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 234.95 162.56 0)
+			(at 234.95 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11386,7 +11390,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 214.63 148.59 180)
+		(at 214.63 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11396,7 +11400,7 @@
 		(dnp no)
 		(uuid "44742f80-710a-4cc6-8d5c-a7d2d91594dd")
 		(property "Reference" "LED69"
-			(at 214.63 137.16 0)
+			(at 214.63 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11406,7 +11410,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 214.63 134.62 0)
+			(at 214.63 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11416,7 +11420,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 213.36 140.97 0)
+			(at 215.9 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11428,7 +11432,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 212.09 139.065 0)
+			(at 217.17 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12159,7 +12163,7 @@
 		(dnp no)
 		(uuid "508013f3-3f4e-4134-8a93-d63ffbcf40c2")
 		(property "Reference" "LED78"
-			(at 153.67 165.1 0)
+			(at 153.67 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12169,7 +12173,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 153.67 162.56 0)
+			(at 153.67 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13675,7 +13679,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 275.59 148.59 180)
+		(at 275.59 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13685,7 +13689,7 @@
 		(dnp no)
 		(uuid "70b06673-9589-4fb8-96b8-04188df9bff6")
 		(property "Reference" "LED72"
-			(at 275.59 137.16 0)
+			(at 275.59 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13695,7 +13699,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 275.59 134.62 0)
+			(at 275.59 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13705,7 +13709,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 274.32 140.97 0)
+			(at 276.86 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13717,7 +13721,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 273.05 139.065 0)
+			(at 278.13 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14597,7 +14601,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 113.03 148.59 180)
+		(at 113.03 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14607,7 +14611,7 @@
 		(dnp no)
 		(uuid "85280900-49bf-4a29-b085-fad456933b8b")
 		(property "Reference" "LED64"
-			(at 113.03 137.16 0)
+			(at 113.03 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14617,7 +14621,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 113.03 134.62 0)
+			(at 113.03 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14627,7 +14631,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 111.76 140.97 0)
+			(at 114.3 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14639,7 +14643,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 110.49 139.065 0)
+			(at 115.57 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15181,7 +15185,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 234.95 148.59 180)
+		(at 234.95 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15191,7 +15195,7 @@
 		(dnp no)
 		(uuid "8e847e99-ebc4-4d74-8cc5-f319e3a85b00")
 		(property "Reference" "LED70"
-			(at 234.95 137.16 0)
+			(at 234.95 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15201,7 +15205,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 234.95 134.62 0)
+			(at 234.95 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15211,7 +15215,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 233.68 140.97 0)
+			(at 236.22 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15223,7 +15227,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 232.41 139.065 0)
+			(at 237.49 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15360,7 +15364,7 @@
 		(dnp no)
 		(uuid "90ea9419-6b35-4add-bfe9-3a8035849031")
 		(property "Reference" "LED83"
-			(at 336.55 165.1 0)
+			(at 336.55 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15370,7 +15374,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 336.55 162.56 0)
+			(at 336.55 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15862,7 +15866,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 336.55 148.59 180)
+		(at 336.55 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15872,7 +15876,7 @@
 		(dnp no)
 		(uuid "97521628-59ce-495e-adde-537e7ca5744e")
 		(property "Reference" "LED73"
-			(at 336.55 137.16 0)
+			(at 336.55 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15882,7 +15886,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 336.55 134.62 0)
+			(at 336.55 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15892,7 +15896,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 335.28 140.97 0)
+			(at 337.82 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15904,7 +15908,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 334.01 139.065 0)
+			(at 339.09 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16128,7 +16132,7 @@
 		(dnp no)
 		(uuid "9b2facfe-0629-4fc4-bd9d-05ec3784eb1b")
 		(property "Reference" "LED82"
-			(at 275.59 165.1 0)
+			(at 275.59 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16138,7 +16142,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 275.59 162.56 0)
+			(at 275.59 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16549,7 +16553,7 @@
 		(dnp no)
 		(uuid "a1ca5420-6fbc-48f2-860e-d2b7aa92ecdd")
 		(property "Reference" "LED81"
-			(at 255.27 165.1 0)
+			(at 255.27 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16559,7 +16563,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 255.27 162.56 0)
+			(at 255.27 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16955,7 +16959,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 255.27 148.59 180)
+		(at 255.27 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16965,7 +16969,7 @@
 		(dnp no)
 		(uuid "b1bcbd85-58e3-4089-a255-92480cf7500c")
 		(property "Reference" "LED71"
-			(at 255.27 137.16 0)
+			(at 255.27 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16975,7 +16979,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 255.27 134.62 0)
+			(at 255.27 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16985,7 +16989,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 254 140.97 0)
+			(at 256.54 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16997,7 +17001,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 252.73 139.065 0)
+			(at 257.81 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17554,7 +17558,7 @@
 		(dnp no)
 		(uuid "bc6e5fd4-bd79-4da8-8694-0441ac6fd129")
 		(property "Reference" "LED76"
-			(at 72.39 165.1 0)
+			(at 72.39 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17564,7 +17568,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 72.39 162.56 0)
+			(at 72.39 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18471,7 +18475,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 133.35 148.59 180)
+		(at 133.35 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18481,7 +18485,7 @@
 		(dnp no)
 		(uuid "cd535c0c-3893-45e7-8ef6-d19556da4c84")
 		(property "Reference" "LED65"
-			(at 133.35 137.16 0)
+			(at 133.35 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18491,7 +18495,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 133.35 134.62 0)
+			(at 133.35 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18501,7 +18505,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 132.08 140.97 0)
+			(at 134.62 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18513,7 +18517,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 130.81 139.065 0)
+			(at 135.89 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18645,17 +18649,17 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 52.07 148.59 180)
+		(at 52.07 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d21b66ea-da65-48c0-8289-ecb1ff1a8856")
 		(property "Reference" "LED61"
-			(at 52.07 137.16 0)
+			(at 52.07 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18665,7 +18669,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 52.07 134.62 0)
+			(at 52.07 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18675,7 +18679,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 50.8 140.97 0)
+			(at 53.34 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18687,7 +18691,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 49.53 139.065 0)
+			(at 54.61 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19746,7 +19750,7 @@
 		(dnp no)
 		(uuid "e0319ee2-6ed8-4af7-a883-0c1024801ba1")
 		(property "Reference" "LED75"
-			(at 52.07 165.1 0)
+			(at 52.07 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19756,7 +19760,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 52.07 162.56 0)
+			(at 52.07 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19910,7 +19914,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 153.67 148.59 180)
+		(at 153.67 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19920,7 +19924,7 @@
 		(dnp no)
 		(uuid "e0c60747-2071-47e3-89d9-8c1256355283")
 		(property "Reference" "LED66"
-			(at 153.67 137.16 0)
+			(at 153.67 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19930,7 +19934,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 153.67 134.62 0)
+			(at 153.67 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19940,7 +19944,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 152.4 140.97 0)
+			(at 154.94 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19952,7 +19956,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 151.13 139.065 0)
+			(at 156.21 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19997,7 +20001,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 356.87 148.59 180)
+		(at 356.87 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20007,7 +20011,7 @@
 		(dnp no)
 		(uuid "e2a3aa02-80ad-448c-a2e4-c29e10212059")
 		(property "Reference" "LED74"
-			(at 356.87 137.16 0)
+			(at 356.87 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20017,7 +20021,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 356.87 134.62 0)
+			(at 356.87 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20027,7 +20031,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 355.6 140.97 0)
+			(at 358.14 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20039,7 +20043,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 354.33 139.065 0)
+			(at 359.41 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20331,7 +20335,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 194.31 148.59 180)
+		(at 194.31 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20341,7 +20345,7 @@
 		(dnp no)
 		(uuid "ea007858-aab1-4d5b-aacb-88ce6c41f040")
 		(property "Reference" "LED68"
-			(at 194.31 137.16 0)
+			(at 194.31 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20351,7 +20355,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 194.31 134.62 0)
+			(at 194.31 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20361,7 +20365,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 193.04 140.97 0)
+			(at 195.58 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20373,7 +20377,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 191.77 139.065 0)
+			(at 196.85 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20858,7 +20862,7 @@
 		(dnp no)
 		(uuid "f0b39996-c5c1-4efd-9604-df5cabb82aa2")
 		(property "Reference" "LED84"
-			(at 356.87 165.1 0)
+			(at 356.87 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20868,7 +20872,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 356.87 162.56 0)
+			(at 356.87 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
